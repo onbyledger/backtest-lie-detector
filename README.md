@@ -1,5 +1,7 @@
 # backtest-lie-detector
 
+[![tests](https://github.com/onbyledger/backtest-lie-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/onbyledger/backtest-lie-detector/actions/workflows/tests.yml)
+
 Checks that try to break a backtest before the market does.
 
 Most backtests that look great are wrong, and they are wrong in a handful of familiar ways. Each check here targets one of them. They were written after being fooled.
@@ -66,3 +68,5 @@ This is a research tool, not investment advice.
 ## Reference
 
 D. H. Bailey and M. López de Prado, *The Deflated Sharpe Ratio*, Journal of Portfolio Management, 2014.
+
+*Related: [Why most edges die](https://github.com/onbyledger/why-most-edges-die) · [sealed-ledger](https://github.com/onbyledger/sealed-ledger)*
