@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backtest-lie-detector"
+version = "0.1.0"
+description = "Checks that try to break a backtest before the market does"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["liedetector"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
